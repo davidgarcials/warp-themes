@@ -1,0 +1,27 @@
+name: 'Panda'
+# Warp theme built from the Panda Syntax palette
+# Source: https://github.com/siamak/panda-syntax-vscode (themes/colors.yaml)
+# All hex values are taken directly from the Panda palette.
+accent: '#B084EB'        # _purple - Panda's signature accent
+background: '#292A2B'     # _background-light (seal) - main editor background
+foreground: '#E6E6E6'    # _foreground (very-light-gray) - primary font color
+details: 'darker'
+terminal_colors:
+  normal:
+    black: '#222223'     # _charcoal (darkest palette value)
+    red: '#FF2C6D'       # _red
+    green: '#19F9D8'     # _green (Panda's signature mint, used for strings)
+    yellow: '#FFB86C'    # _orange
+    blue: '#45A9F9'      # _blue
+    magenta: '#FF75B5'   # _pink
+    cyan: '#6FC1FF'      # _light-blue
+    white: '#E6E6E6'     # _very-light-gray
+  bright:
+    black: '#676B79'     # _light-midnight (comment color)
+    red: '#FF4B82'       # _light-red
+    green: '#6FE7D2'     # _light-green
+    yellow: '#FFCC95'    # _light-orange
+    blue: '#6FC1FF'      # _light-blue
+    magenta: '#FF9AC1'   # _light-pink
+    cyan: '#6FE7D2'      # _light-green (mint) - distinct, cyan-like bright variant
+    white: '#FFFFFF'     # _very-light-gray-fade
