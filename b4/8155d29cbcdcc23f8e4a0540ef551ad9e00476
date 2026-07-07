@@ -1,0 +1,19 @@
+panda.yaml
+  s_7e0aca51f11f6f::t_f2c416018a0a83 5
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.10",
+  "base_commit_sha": "b48155d29cbcdcc23f8e4a0540ef551ad9e00476",
+  "prompts": {},
+  "sessions": {
+    "s_7e0aca51f11f6f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "4e5bc2dc-4411-4aaa-bb5c-ae1c48693112",
+        "model": "claude-fable-5"
+      },
+      "human_author": "david.garcia <david.garcia@lansweeper.com>"
+    }
+  }
+}
