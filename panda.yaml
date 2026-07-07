@@ -2,7 +2,7 @@ name: 'Panda'
 # Warp theme built from the Panda Syntax palette
 # Source: https://github.com/siamak/panda-syntax-vscode (themes/colors.yaml)
 # All hex values are taken directly from the Panda palette.
-accent: '#B084EB'        # _purple - Panda's signature accent
+accent: '#FF75B5'        # _pink - accent drives link/URL color in chat blocks
 background: '#292A2B'     # _background-light (seal) - main editor background
 foreground: '#E6E6E6'    # _foreground (very-light-gray) - primary font color
 details: 'darker'
